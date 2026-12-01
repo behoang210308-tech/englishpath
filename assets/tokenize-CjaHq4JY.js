@@ -1,0 +1,1 @@
+var e=/[A-Za-z]+(?:['’-][A-Za-z]+)*/gu;function t(t){let n=[],r=0;for(let i of t.matchAll(e)){let e=i.index;e>r&&n.push({text:t.slice(r,e),isWord:!1}),n.push({text:i[0],isWord:!0}),r=e+i[0].length}return r<t.length&&n.push({text:t.slice(r),isWord:!1}),n}function n(t){return(t.match(e)??[]).map(e=>e.toLowerCase())}export{n,t};

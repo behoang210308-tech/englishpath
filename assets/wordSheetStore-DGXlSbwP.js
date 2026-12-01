@@ -1,0 +1,1 @@
+import{m as e}from"./vendor-data-DISGKbn1.js";var t=e()(e=>({request:null,open:t=>{e({request:t})},close:()=>{e({request:null})}}));export{t};

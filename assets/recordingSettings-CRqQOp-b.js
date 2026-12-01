@@ -1,0 +1,1 @@
+import{m as e,p as t}from"./vendor-data-DISGKbn1.js";import{t as n}from"./recordingRepo-t3Hewlj0.js";var r=e()(t(e=>({quotaBytes:n,setQuotaMb:t=>{e({quotaBytes:Math.max(5,t)*1024*1024})}}),{name:`englishpath.recordings`}));export{r as t};

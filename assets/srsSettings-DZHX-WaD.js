@@ -1,0 +1,1 @@
+import{m as e,p as t}from"./vendor-data-DISGKbn1.js";var n=e()(t(e=>({dailyLimit:20,setDailyLimit:t=>{e({dailyLimit:Math.max(1,Math.min(t,200))})}}),{name:`englishpath.srs`}));export{n as t};
