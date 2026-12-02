@@ -1,0 +1,1 @@
+import{r as e}from"./stage0-7fkZ2GzG.js";function t(t,n=e){let r=new Set(n),i=new Map(t.map(e=>[e.lessonId,e])),a=n.filter(e=>i.get(e)?.status===`mastered`).length,o=n.find(e=>i.get(e)?.status!==`mastered`)??null,s=t.some(e=>!r.has(e.lessonId)),c=a>=n.length;return{done:a,total:n.length,complete:c,nextLessonId:o,returning:s,locked:!c&&!s}}export{t};
